@@ -8,10 +8,11 @@ Adresse : `https://thomaslecussan-bit.github.io/Musculation/Khilliann.html`
 - **Renommer une séance** : touche son nom (avec le petit crayon) ; l'historique suit. Boutons Partager et Modifier en icônes
 - **Écran toujours allumé** pendant la séance (case à cocher sous le chrono) et vibration longue à la fin du repos ; le chrono reste juste même si l'appli passe en arrière-plan
 - Barre d'onglets en icônes, fixée en bas de l'écran (Séance, Historique, Stats, Coach)
-- **Nouveautés V6.0** : à la première ouverture après la mise à jour, un mini-tutoriel des nouveautés (5 écrans) s'affiche et doit être suivi jusqu'au bout. Il ne revient pas ensuite, et on peut le revoir en bas de page (lien « Nouveautés V6.0 »)
+- **Technique en 3D (V6.1)** : un bouton « 3D » devant chaque exercice (à droite du muscle) ouvre un mannequin qui fait le mouvement en boucle. On le fait tourner au doigt, on peut le mettre en pause, le ralentir, choisir la vue (face, profil, 3/4). Les muscles qui travaillent sont en rose, avec 3 conseils d'exécution. 166 des 168 exercices du catalogue ont une animation ; les exercices personnalisés en ont une si leur nom ressemble à un exercice connu
+- **Nouveautés V6.0** : à la première ouverture après la mise à jour, un mini-tutoriel des nouveautés (5 écrans) s'affiche et doit être suivi jusqu'au bout. Il ne revient pas ensuite, et on peut le revoir en bas de page (lien « Nouveautés V6.1 »)
 - **Recherche d'exercice** : en mode Modifier, touche le nom de l'exercice → fenêtre avec barre de recherche en haut (accents ignorés, filtre aussi par muscle ou matériel).
 
-## Fonctionnalités (V6.0)
+## Fonctionnalités (V6.1)
 
 - Pas de code : l'appli s'ouvre directement
 - **8 séances** (chiffres néon 1 à 8 : Haut A, Bas A, Haut B, Bas B, Haut C, Bas C, Haut D, Bas D)
