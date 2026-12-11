@@ -5,9 +5,13 @@ Un seul fichier (`Khilliann.html`), sans serveur, sans compte : les données res
 
 Adresse : `https://thomaslecussan-bit.github.io/Musculation/Khilliann.html`
 
+- **Renommer une séance** : touche son nom (avec le petit crayon) ; l'historique suit. Boutons Partager et Modifier en icônes
+- **Écran toujours allumé** pendant la séance (case à cocher sous le chrono) et vibration longue à la fin du repos ; le chrono reste juste même si l'appli passe en arrière-plan
+- Barre d'onglets en icônes, fixée en bas de l'écran (Séance, Historique, Stats, Coach)
+- **Nouveautés V6.0** : à la première ouverture après la mise à jour, un mini-tutoriel des nouveautés (5 écrans) s'affiche et doit être suivi jusqu'au bout. Il ne revient pas ensuite, et on peut le revoir en bas de page (lien « Nouveautés V6.0 »)
 - **Recherche d'exercice** : en mode Modifier, touche le nom de l'exercice → fenêtre avec barre de recherche en haut (accents ignorés, filtre aussi par muscle ou matériel).
 
-## Fonctionnalités (V4)
+## Fonctionnalités (V6.0)
 
 - Pas de code : l'appli s'ouvre directement
 - **8 séances** (chiffres néon 1 à 8 : Haut A, Bas A, Haut B, Bas B, Haut C, Bas C, Haut D, Bas D)
@@ -16,7 +20,9 @@ Adresse : `https://thomaslecussan-bit.github.io/Musculation/Khilliann.html`
 - **Notes** sur chaque exercice (bulle), visibles dans l'historique
 - **Records (PR)** : puce dorée quand on bat son meilleur poids
 - Historique filtrable + **courbe de progression** par exercice
+- **Partage de séance** : bouton « Partager » → QR code + lien (WhatsApp, SMS…). Celui qui reçoit touche le lien, choisit la case 1 à 8 à remplacer et importe (seuls les exercices passent, jamais l'historique)
 - **Chrono de séance** : démarre à la 1re série validée, s'arrête au bouton « Terminer la séance »
+- Onglet **Coach** : tu coches tes muscles (ex. dos + pectoraux) et la durée, l'appli crée une séance avec note du coach, conseils, repos et reps. Bouton ↻ pour changer un exercice, « Autre tirage », puis « Exporter dans une séance » (case 1 à 8, avec annulation). Ça marche sans internet
 - Onglet **Statistiques** (à la place de Poids) : poids total soulevé par jour / semaine / mois, courbe façon Strava, carte des muscles travaillés (face / dos), poids par muscle, améliorations et exercices à relancer
 - (Les anciennes pesées restent dans les données et dans l'export.)
 - Chrono de repos (réglable), alerte sonore et vibration
